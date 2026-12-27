@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Micro-animações para Site</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-dots" aria-hidden="true"></div>
+    <span class="badge"><span class="pulse-dot"></span> 48 modelos prontos para copiar</span>
+    <h1>Micro-animações para deixar seu <span class="hl">site vivo</span></h1>
+    <p>Loaders, pontinhos pulsando, bolinhas quicando, relógio, sinal e ícones que se mexem sem parar — em loop infinito, no claro e no escuro. Achou uma que combina com seu site? Clique em <b>Copiar código</b> e cole no seu HTML.</p>
+    <div class="hero-stats">
+      <span><b>48</b> animações</span>
+      <span><b>6</b> categorias</span>
+      <span><b>100%</b> CSS puro, sem imagens</span>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input id="busca" type="search" placeholder="Buscar pelo nome… ex.: coração, relógio, bolinhas" aria-label="Buscar animação pelo nome">
+      </label>
+      <button class="tool-btn" id="btn-tema" type="button" aria-label="Alternar tema claro e escuro">
+        <span id="tema-icone" aria-hidden="true"></span><span id="tema-texto">Escuro</span>
+      </button>
+      <button class="tool-btn" id="btn-pausar" type="button" aria-pressed="false">
+        <span aria-hidden="true" id="pausar-icone">❚❚</span><span id="pausar-texto">Pausar</span>
+      </button>
+    </div>
+    <div class="colors" role="group" aria-label="Cor das animações">
+      <span>Cor das animações:</span>
+      <span id="cores"></span>
+    </div>
+    <nav class="filters" id="filtros" aria-label="Filtrar por categoria"></nav>
+    <p class="result-count" id="contagem" aria-live="polite"></p>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="grid" id="grade" aria-label="Lista de micro-animações"></section>
+
+  <section class="how" aria-labelledby="como-usar">
+    <h2 id="como-usar">Como usar no seu site</h2>
+    <p>Cada modelo é um pedacinho de HTML com o CSS junto, sem biblioteca e sem imagem. Funciona em qualquer página: site de portfólio, loja, painel ou página de login.</p>
+    <ol class="steps">
+      <li><span class="step-n">1</span><div><b>Escolha a cor</b><span>Use as bolinhas de cor aqui em cima — o código copiado já sai na cor escolhida.</span></div></li>
+      <li><span class="step-n">2</span><div><b>Clique em “Copiar código”</b><span>O HTML e o CSS da animação vão juntos para a área de transferência.</span></div></li>
+      <li><span class="step-n">3</span><div><b>Cole no seu arquivo</b><span>Cole onde a animação deve aparecer no seu <code>index.html</code> e salve. Pronto, ela já roda em loop.</span></div></li>
+    </ol>
+    <div class="tips">
+      <h3>Para ajustar do seu jeito</h3>
+      <ul>
+        <li><b>Cor:</b> troque o código hexadecimal (ex.: <code>#6c5ce7</code>) pela cor da sua marca.</li>
+        <li><b>Velocidade:</b> mude o tempo em <code>animation: nome 1s …</code> — número menor, animação mais rápida.</li>
+        <li><b>Tamanho:</b> altere <code>width</code> e <code>height</code> do elemento principal da animação.</li>
+        <li><b>Mais de uma na mesma página:</b> pode colar quantas quiser; cada modelo usa nomes próprios e não briga com os outros.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Jonathan Fragoso — Micro-animações para Site</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
